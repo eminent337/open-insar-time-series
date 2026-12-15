@@ -1,0 +1,18 @@
+{
+  "valid_pixels": 268875,
+  "subsidence_pixels_gt15mm_yr": 63570,
+  "subsidence_pct": 23.64,
+  "mean_temporal_coherence": 0.9197,
+  "velocity_p01_mm_yr": -98.16,
+  "velocity_p05_mm_yr": -72.07,
+  "velocity_median_mm_yr": -3.44,
+  "velocity_p95_mm_yr": 0.88,
+  "max_subsidence_mm_yr": -141.55,
+  "elapsed_seconds": 145.04,
+  "device": "cpu",
+  "grid_shape": [
+    1248,
+    1742
+  ],
+  "zenodo_doi": "10.5281/zenodo.22275256"
+}

@@ -14,6 +14,17 @@ All inputs are streamed directly from **Zenodo Record `22275256`** (real Sentine
 
 In addition, `src/open_insar/sbas.py` implements full batched PyTorch SBAS least-squares inversion, triangle loop-closure RMS checks, and topographic phase-elevation delay regression (verified by `pytest`).
 
+## Verified Real-Data Results (Bandung Basin, DOI: `10.5281/zenodo.22275256`)
+
+| Metric | Value |
+| :--- | :---: |
+| Grid Shape (`stride=2`) | `1248 × 1742` |
+| Valid Coherent Pixels | `268,875` |
+| Mean Temporal Coherence | **`0.9197`** |
+| Subsidence Pixels (`< -15 mm/yr`, `SNR ≥ 2.0`) | **`63,570` (`23.64%`)** |
+| LOS Velocity `p05` / `p01` | **`-72.07` / `-98.16 mm/yr`** |
+| Peak Subsidence Rate | **`-141.55 mm/yr`** |
+
 ## Quickstart
 ```bash
 PYTHONPATH=src pytest -q
