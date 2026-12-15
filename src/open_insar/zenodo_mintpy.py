@@ -16,7 +16,7 @@ import h5py
 import numpy as np
 import torch
 
-ZENODO_BASE = "https://zenodo.org/records/22275256/files"
+ZENODO_BASE = "https://zenodo.org/api/records/22275256/files"
 FILES = ("geo_velocity.h5", "geo_temporalCoherence.h5", "geo_maskTempCoh.h5")
 
 
