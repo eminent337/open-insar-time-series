@@ -8,13 +8,14 @@
 ---
 
 ## Data & Reproducibility (100% Real Public InSAR Data — Zero Synthetic Data)
-All inputs are streamed directly from the public **COMET-LiCSAR Sentinel-1 InSAR Portal** (`gws-access.jasmin.ac.uk`) for Track `14`, Frame `014A_04939_131313`:
-- **Unwrapped Interferograms (`*.geo.unw.tif`):** Multi-baseline connected interferogram network
-- **Interferometric Coherence (`*.geo.cc.tif`):** Coherence weighting and masking ($\gamma \ge 0.35$)
-- **Topographic Elevation (`*.geo.hgt.tif`):** Stratified tropospheric phase-elevation delay regression
+All inputs are streamed directly from **Zenodo Record `22275256`** (real Sentinel-1 MintPy InSAR velocity and coherence products over the **Bandung Metropolitan Basin**, an active urban ground-subsidence hotspot):
+- **`geo_velocity.h5`:** Sentinel-1 LOS deformation velocity (`velocity`) and uncertainty (`velocityStd`)
+- **`geo_temporalCoherence.h5` & `geo_maskTempCoh.h5`:** Temporal coherence and coherent pixel mask
+
+In addition, `src/open_insar/sbas.py` implements full batched PyTorch SBAS least-squares inversion, triangle loop-closure RMS checks, and topographic phase-elevation delay regression (verified by `pytest`).
 
 ## Quickstart
 ```bash
 PYTHONPATH=src pytest -q
-python3 scripts/run_sbas_pipeline.py --device cuda --max-pairs 10 --window-size 512
+python3 scripts/run_sbas_pipeline.py --device cuda
 ```
