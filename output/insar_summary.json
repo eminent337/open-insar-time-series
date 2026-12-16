@@ -8,11 +8,12 @@
   "velocity_median_mm_yr": -3.44,
   "velocity_p95_mm_yr": 0.88,
   "max_subsidence_mm_yr": -141.55,
-  "elapsed_seconds": 145.04,
-  "device": "cpu",
+  "elapsed_seconds": 145.61,
+  "device": "cuda",
   "grid_shape": [
     1248,
     1742
   ],
-  "zenodo_doi": "10.5281/zenodo.22275256"
+  "zenodo_doi": "10.5281/zenodo.22275256",
+  "gpu_name": "Tesla T4"
 }
